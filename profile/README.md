@@ -19,7 +19,6 @@ Repositorios de software a medida para operación clínica, tesorería e integra
 | Nombre en el portal | Repositorio | Descripción |
 | --- | --- | --- |
 | **Portal de acceso** | [`hub`](https://github.com/Dra-Skin/hub) | Entrada única a las aplicaciones (tarjetas por módulo) |
-| **Central de atención** | [`skinbot`](https://github.com/Dra-Skin/skinbot) | Bandeja tipo Zendesk: conversaciones, citas, HiMed y Odoo |
 | **Tesorería y pagos** | [`tesoreria-y-pagos`](https://github.com/Dra-Skin/tesoreria-y-pagos) | Caja, recaudo y aprobación de facturas contra Odoo |
 
 ## Flujo de trabajo
