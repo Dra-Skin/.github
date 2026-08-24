@@ -7,4 +7,4 @@ Este repositorio define la página de presentación en [github.com/Dra-Skin](htt
 
 ## Anclar repositorios
 
-En el perfil de la org → **Customize pins** → seleccionar `hub`, `skinbot` y `tesoreria-y-pagos`.
+En el perfil de la org → **Customize pins** → seleccionar `hub`, `skinbot`, `tesoreria-y-pagos` y `Databases`.

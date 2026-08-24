@@ -21,6 +21,12 @@ Repositorios de software a medida para operación clínica, tesorería e integra
 | **Portal de acceso** | [`hub`](https://github.com/Dra-Skin/hub) | Entrada única a las aplicaciones (tarjetas por módulo) |
 | **Tesorería y pagos** | [`tesoreria-y-pagos`](https://github.com/Dra-Skin/tesoreria-y-pagos) | Caja, recaudo y aprobación de facturas contra Odoo |
 
+## Datos e integración
+
+| Área | Repositorio | Descripción |
+| --- | --- | --- |
+| **Mapeo de fuentes y relaciones** | [`Databases`](https://github.com/Dra-Skin/Databases) | Excel originales, diagramas DBML, diccionarios y reportes de cruces de llaves |
+
 ## Flujo de trabajo
 
 1. Clonar el repo que corresponda.
@@ -34,6 +40,7 @@ Repositorios de software a medida para operación clínica, tesorería e integra
 | `hub` | Vite + React |
 | `skinbot` | Python (FastAPI), React, WhatsApp, integraciones |
 | `tesoreria-y-pagos` | Python (FastAPI + uv), React, Odoo XML-RPC |
+| `Databases` | Python (openpyxl), DBML, diccionarios de datos |
 
 ## Marca
 
