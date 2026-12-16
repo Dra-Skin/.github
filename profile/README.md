@@ -44,9 +44,9 @@ Repositorios de software a medida para operación clínica, tesorería, ERP e in
 ## Flujo de trabajo
 
 1. Clonar el repositorio que corresponda.
-2. Crear una rama por cambio a partir de `main`, con prefijo según el tipo: `feat/`, `fix/`, `chore/` o `docs/`.
+2. Trabajar en la rama personal (`jose` u `omar`), que se mantiene al día con `main`, o en una rama por cambio con prefijo `feat/`, `fix/`, `chore/` o `docs/`.
 3. Abrir un **Pull Request** hacia `main` para revisión.
-4. Borrar la rama cuando el Pull Request se fusiona.
+4. Las ramas por cambio se borran cuando el Pull Request se fusiona; las personales se conservan.
 
 Las credenciales y los datos personales nunca se versionan: cada repositorio trae una plantilla `.env.example` y un `.gitignore` que los deja por fuera.
 
